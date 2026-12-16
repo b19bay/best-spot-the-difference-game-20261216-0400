@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moth &amp; Moonlight — 12 Night Post Rooms, 93 Slips Before the Dawn Train</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud">
+  <div id="brand">
+    <div id="title">Moth &amp; Moonlight</div>
+    <div id="subtitle">the night post office · dawn train 6:00</div>
+  </div>
+  <div id="roomBox">
+    <div id="roomName">Room 1 · Sorting Hall</div>
+    <div id="roomDots"></div>
+  </div>
+  <div id="counterBox">
+    <div id="counter">5</div>
+    <div id="counterLabel">slips still hiding</div>
+  </div>
+  <div id="stats">
+    <div><span id="timer">0:00</span><label>time</label></div>
+    <div><span id="score">0</span><label>score</label></div>
+    <div><span id="streak">×0</span><label>streak</label></div>
+    <div><span id="misses">0</span><label>misclicks</label></div>
+  </div>
+  <div id="buttons">
+    <button id="hintBtn" type="button">Hint <span id="hintsLeft">3</span></button>
+    <button id="restartBtn" type="button">Restart room</button>
+    <button id="roomsBtn" type="button">Rooms</button>
+  </div>
+</header>
+
+<main id="stage">
+  <figure class="panelWrap">
+    <canvas id="panelA" width="1000" height="700"></canvas>
+    <figcaption>as the moth left it</figcaption>
+  </figure>
+  <div id="divider"><span>✦</span></div>
+  <figure class="panelWrap">
+    <canvas id="panelB" width="1000" height="700"></canvas>
+    <figcaption>as the dawn inspector found it</figcaption>
+  </figure>
+  <div id="toast" hidden></div>
+  <div id="overlay" hidden>
+    <div id="overlayCard">
+      <h1 id="overlayTitle"></h1>
+      <p id="overlayText"></p>
+      <div id="overlayStars"></div>
+      <div id="overlayButtons"></div>
+    </div>
+  </div>
+</main>
+
+<footer id="foot">
+  <span>Click either picture where they differ.</span>
+  <span class="keys">Arrows move the lens · Enter marks · H hint · R restart · 1–9,0,-,= rooms</span>
+  <span id="totalProgress"></span>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
